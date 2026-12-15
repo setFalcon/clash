@@ -1,3 +1,4 @@
 payload:
   - DOMAIN-SUFFIX,imcq.top
+  - DOMAIN-SUFFIX,spark.he
   - IP-CIDR,47.107.111.255/32,no-resolve
