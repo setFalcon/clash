@@ -3,3 +3,4 @@ payload:
   - DOMAIN-SUFFIX,spark.he
   - DOMAIN-SUFFIX,happyelements.net
   - IP-CIDR,47.107.111.255/32,no-resolve
+  - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
