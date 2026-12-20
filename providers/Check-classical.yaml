@@ -47,7 +47,6 @@ payload:
   - DOMAIN-SUFFIX,ip125.com
   - DOMAIN-SUFFIX,skk.moe
   - DOMAIN-SUFFIX,ip111.cn
-  - DOMAIN-SUFFIX,ping0.cc
   - DOMAIN-SUFFIX,ip.sb
   - DOMAIN-SUFFIX,ipify.org
   - DOMAIN-SUFFIX,whoer.com
