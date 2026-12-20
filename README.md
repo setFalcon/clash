@@ -10,6 +10,7 @@ list/                        # 自维护规则源（.list 纯文本格式）
   AI.list                    #   AI 服务合集（OpenAI/Claude/Gemini/Copilot/Meta AI/Perplexity/Grok 等）
   Apple.list                 #   Apple 全家桶合并版（含 Apple Intelligence / iCloud 私密转送）
   Check.list                 #   IP 检测 / 测速站点
+  Direct.list                #   强制直连：自有域名/主机 + LAN 局域网（路由器、ARPA 反向解析、私网 IP 段）
   BiliBiliIntl.list          #   B 站港澳台 / 国际版
   HBO.list                   #   HBO / HBO Max / Cinemax（已排除 HBO Asia 相关域名）
   HBOAsia.list               #   HBO Asia / HBO GO Asia（上游覆盖不全，自维护）
